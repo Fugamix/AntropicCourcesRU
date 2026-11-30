@@ -13,6 +13,7 @@ The required end state is:
 - content may be translated to Russian;
 - videos, subtitles, and audio may be localized;
 - no invented UI, helper prose, summaries, or explanatory blocks may appear unless they also exist on the original page.
+- AIXÒ ÉS NOU
 
 ## Hard rules
 
